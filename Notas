@@ -29,5 +29,5 @@ Silvina define flujo de trabajo para Educación a Distancia
 3) preguntar a Geminis/chat gpt "que descriptoers deberia usar en gscholar para buscar art cientidifoc de educ a distancia pero en ingles
 4) elegimos 2 descriptores de un conjunto grande  devuelto por geminis
 5) vuelvo al Gsholar con esos descriptores
-6) buscar en gh los materiales de la clase, carpeta D, imagen thematicmaps
+6) buscar en gh los materiales de la clase, carpeta D, imagen thematicmaps  se obtiene con Bibliometrix
 7) 
