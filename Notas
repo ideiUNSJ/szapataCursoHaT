@@ -37,3 +37,6 @@ Silvina define flujo de trabajo para Educación a Distancia
 11) las imagenes en obsidyan deben tener Caption numero de fig+datos+fuente
 12) tambien usamos publish or perish (se descarga) con los mismos desccriptores de busqueda "educ a distancia"
 13) bajar la busqueda en bibtext y guardarla en la carpeta del obsidyan
+14) tb puedo usar openalex
+15) posit R. cargamos file .bib .csv  todos archivos de referecias bibliograficas (upload) 
+16) cargamos lib bibliometrix (package) 
