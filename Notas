@@ -56,12 +56,28 @@ buqueda simple y avanzadas y descargamos file de ref bibliograficas en formato b
 yo: antes que naada definir flujo de trabajo, se podria empezar buscnado los decriptores correctos, luego con GS y PorP y OpenAlex buscamos bliografia .bib. aplicando criterios de exclusion e inclsusion,
 luego usamos biblometrix en Posit, Dejando todo el registro en Flujo de trabajo.
 puedo diagramar el metodo Prisma con los datos del flujo de datos.
+ Open Alex puedo usar la API (rueda de configuracion) con clave para conectar Openalex con Biblioshiny (en parte derecha API Openalex)
+en ajustes de OpenAlex esta la cla de la API, debemos tener cuenta mail instituiconal
+
 
 Ahora volvemos a Posit Cloud
 abrimos proyecto eda  biblioshiny()  datos..cargar e importar... coleccion de muestra ..start..
 ver analisis de datos, distintas graficas y ver el ecualizador de cada una de ellas
 vamos al diagrama Prisma (minuto 44 aprox), registramos los pasos, con los registros y fitros  y al final descargamos la imagen del diagrama Prisma
 en la carpeta imagen de obsidian
+
+Ahora DATASET
+seguimos en Posit
+creamos carperta de experimientos, ahi adentro cargamos plantilla MD  benchmark.rmd
+cargar lib rmarkdown
+linea 35 ponemos el titulo del paper
+42 el resumen (puedo refritar resumen de paper anterior)
+
+
+
+
+
+
 
 
 
