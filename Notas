@@ -72,6 +72,9 @@ creamos carperta de experimientos, ahi adentro cargamos plantilla MD  benchmark.
 cargar lib rmarkdown
 linea 35 ponemos el titulo del paper
 42 el resumen (puedo refritar resumen de paper anterior)
+ponemos ## PRINCIPALES AUTORES y usamos Perplexity en web con cuenta, subimos un par de articulos pdf buenos no anduvo
+entonces usamos chatgpt, pedimos tabla rmd con resumen de los articulos  autores fecha 
+
 
 
 
