@@ -39,4 +39,8 @@ Silvina define flujo de trabajo para Educación a Distancia
 13) bajar la busqueda en bibtext y guardarla en la carpeta del obsidyan
 14) tb puedo usar openalex
 15) posit R. cargamos file .bib .csv  todos archivos de referecias bibliograficas (upload) 
-16) cargamos lib bibliometrix (package) 
+16) cargamos lib bibliometrix (package/library) en Tools -> install packages
+17) bibliometrix me ayuda a buscar nicho de investigacion, tb podenos sacar reporte para estado del arte como revision bibliografica
+18) luego invocar  Library(bibliometrix)   luego biblioshiny() lanza serv web
+19) abre en navegador pantalla interfaz (tarda)
+20)cargar datos, coleccion de muestra
