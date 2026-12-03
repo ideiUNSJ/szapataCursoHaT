@@ -51,4 +51,17 @@ Encuentro 8
 baul de obsidian, nota flujo de trabajo, probamos herramienstas para econtrar algo q este en area de EdA, primero buscamos los descriptores
 correctos, luego criterios de inclusion y exclusion, bajamos y nos quedamos con un conjunto mínimo de articulos, creamos imagenes como mapa conceptual
 del problema a tratar, usamos el carrot2, luego PorP y bajamos papers de indice H alto, tb en researchgate se puede pedir el paper, luego usamos openalex
-buqueda simple y avanzadas y descargamos file de ref bibliograficas en formato bibtext o en endnote o Isi, 
+buqueda simple y avanzadas y descargamos file de ref bibliograficas en formato bibtext o en endnote o Isi, luego Posit Cloud con biblometrix
+
+yo: antes que naada definir flujo de trabajo, se podria empezar buscnado los decriptores correctos, luego con GS y PorP y OpenAlex buscamos bliografia .bib. aplicando criterios de exclusion e inclsusion,
+luego usamos biblometrix en Posit, Dejando todo el registro en Flujo de trabajo.
+puedo diagramar el metodo Prisma con los datos del flujo de datos.
+
+Ahora volvemos a Posit Cloud
+abrimos proyecto eda  biblioshiny()  datos..cargar e importar... coleccion de muestra ..start..
+ver analisis de datos, distintas graficas y ver el ecualizador de cada una de ellas
+vamos al diagrama Prisma (minuto 44 aprox), registramos los pasos, con los registros y fitros  y al final descargamos la imagen del diagrama Prisma
+en la carpeta imagen de obsidian
+
+
+
