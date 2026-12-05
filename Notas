@@ -81,6 +81,15 @@ se tomo resumen de paper y con la IA se le pidio q resumiera ese texto en una ta
 visual abstract en un paper, 
 https://app.napkin.ai/signin?login_processing=true   NAPKIN para graficos visuales
 
+opencode crea subagentes específicos
+
+Flujo de Proceso Preliminar
+1) Establecer/Definir objetivo de investigación. Puede ser actualizar una Revisión anterior o una nueva hipotesis/pregunta de investigación
+2) Definir descriptores/cadena de busqueda. Usar herramienta apropiada para buscar estas palabras claves o descriptores
+3) Realizar busqueda bibliografica en las herramientas vistas: PorP, OpelA, ScholarG, etc.
+4) Seleccionar manualmente, por fecha, por indice H etc. los papers mas relevantes
+5) Generar archivos bibliográficos .bib .csv etc
+6) Ponerlos en NBLM y comenzar a armar las secciones de la plantilla.rmd: resumen introducción, etc etc.
 
 
 
